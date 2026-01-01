@@ -1,25 +1,18 @@
-const resultInput = document.getElementById('result');
-
-function appendNumber(number) {
-    resultInput.value += number;
+function display(value) {
+    document.getElementById("result").value += value;
 }
 
-function appendOperator(operator) {
-    resultInput.value += operator;
+function clearScreen() {
+    document.getElementById("result").value = "";
 }
 
-function clearResult() {
-    resultInput.value = '';
+function calculate() {
+    var p = document.getElementById("result").value;
+    var q = eval(p);
+    document.getElementById("result").value = q;
 }
 
-function deleteLast() {
-    resultInput.value = resultInput.value.slice(0, -1);
-}
-
-function calculateResult() {
-    try {
-        resultInput.value = eval(resultInput.value);
-    } catch (error) {
-        resultInput.value = 'Error';
-    }
+function backspace() {
+    var value = document.getElementById("result").value;
+    document.getElementById("result").value = value.substr(0, value.length - 1);
 }
