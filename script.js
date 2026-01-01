@@ -1,28 +1,25 @@
-const result = document.getElementById('result');
+const resultInput = document.getElementById('result');
 
 function appendNumber(number) {
-    result.value += number;
+    resultInput.value += number;
 }
 
 function appendOperator(operator) {
-    if (result.value === '' && operator !== '-') {
-        return;
-    }
-    result.value += operator;
+    resultInput.value += operator;
+}
+
+function clearResult() {
+    resultInput.value = '';
+}
+
+function deleteLast() {
+    resultInput.value = resultInput.value.slice(0, -1);
 }
 
 function calculateResult() {
     try {
-        result.value = eval(result.value);
+        resultInput.value = eval(resultInput.value);
     } catch (error) {
-        result.value = 'Error';
+        resultInput.value = 'Error';
     }
-}
-
-function clearResult() {
-    result.value = '';
-}
-
-function deleteLast() {
-    result.value = result.value.slice(0, -1);
 }
