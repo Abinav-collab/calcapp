@@ -1,18 +1,28 @@
-function display(val) {
-    document.getElementById('result').value += val;
+const result = document.getElementById('result');
+
+function appendNumber(number) {
+    result.value += number;
 }
 
-function calculate() {
-    let x = document.getElementById('result').value;
-    let y = eval(x);
-    document.getElementById('result').value = y;
+function appendOperator(operator) {
+    if (result.value === '' && operator !== '-') {
+        return;
+    }
+    result.value += operator;
 }
 
-function clearScreen() {
-    document.getElementById('result').value = '';
+function calculateResult() {
+    try {
+        result.value = eval(result.value);
+    } catch (error) {
+        result.value = 'Error';
+    }
+}
+
+function clearResult() {
+    result.value = '';
 }
 
 function deleteLast() {
-    let x = document.getElementById('result').value;
-    document.getElementById('result').value = x.slice(0, -1);
+    result.value = result.value.slice(0, -1);
 }

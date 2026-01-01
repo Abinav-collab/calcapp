@@ -22,10 +22,10 @@ body {
 .display input {
     width: 100%;
     border: none;
-    background-color: #222;
-    color: #fff;
-    text-align: right;
+    background: none;
+    color: white;
     font-size: 2em;
+    text-align: right;
 }
 
 .keys {
@@ -38,8 +38,9 @@ body {
     padding: 20px;
     font-size: 1.5em;
     cursor: pointer;
+    background-color: #fff;
 }
 
 .keys button:hover {
-    background-color: #ddd;
+    background-color: #f0f0f0;
 }
