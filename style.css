@@ -1,41 +1,51 @@
 .calculator {
-    width: 300px;
-    margin: 0 auto;
-    border: 1px solid #ccc;
-    border-radius: 5px;
-    padding: 10px;
+  width: 300px;
+  margin: 100px auto;
+  border: 1px solid #ccc;
+  padding: 10px;
+  border-radius: 5px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
 }
 
 .display {
-    background-color: #f3f3f3;
-    padding: 10px;
-    border-radius: 5px;
-    margin-bottom: 10px;
+  background-color: #f9f9f9;
+  padding: 10px;
+  border-radius: 5px;
+  margin-bottom: 10px;
 }
 
 .display input {
-    width: 100%;
-    border: none;
-    background-color: transparent;
-    font-size: 24px;
-    text-align: right;
+  width: 100%;
+  border: none;
+  background-color: transparent;
+  font-size: 24px;
+  text-align: right;
 }
 
 .keys {
-    display: grid;
-    grid-template-columns: repeat(4, 1fr);
-    grid-gap: 5px;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 5px;
 }
 
 .keys button {
-    padding: 15px;
-    font-size: 18px;
-    border: 1px solid #ccc;
-    border-radius: 5px;
-    cursor: pointer;
-    background-color: #f9f9f9;
+  padding: 15px;
+  font-size: 18px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  background-color: #eee;
 }
 
 .keys button:hover {
-    background-color: #eaeaea;
+  background-color: #ddd;
+}
+
+.keys button.operator {
+  background-color: #f9a825;
+  color: #fff;
+}
+
+.keys button.operator:hover {
+  background-color: #f57f17;
 }
